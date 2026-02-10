@@ -152,22 +152,23 @@ folders for more details and scripts.
 
 This structure keeps the project modular and easy to scale.
 
-🔧 Setup Instructions
+Setup Instructions
+
 1. Clone the Repository
-git clone <your-github-repo-url>
-cd scalable-web-application
+  git clone <your-github-repo-url>
+  cd scalable-web-application
 
 2. Backend Setup
-cd server
-npm install
+  cd server
+  npm install
 
 
 Create a .env file using .env.example:
 
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-NODE_ENV=development
+  PORT=5000
+  MONGO_URI=your_mongodb_connection_string
+  JWT_SECRET=your_secret_key
+  NODE_ENV=development
 
 
 Run backend:
@@ -179,7 +180,7 @@ cd frontend
 npm install
 npm run dev
 
-🔌 API Documentation
+API Documentation
 
 A Postman collection is included in the repository for testing all APIs:
 
